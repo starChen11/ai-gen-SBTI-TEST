@@ -1,0 +1,68 @@
+// Variables
+@bg: #f6faf6;
+@panel: #ffffff;
+@text: #1e2a22;
+@muted: #6a786f;
+@line: #dbe8dd;
+@soft: #edf6ef;
+@accent: #6c8d71;
+@accent-strong: #4d6a53;
+@shadow: 0 16px 40px rgba(47, 73, 55, 0.08);
+@radius: 22px;
+
+* { box-sizing: border-box; }
+html, body { margin: 0; padding: 0; }
+body {
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
+  background: radial-gradient(circle at top left, #f8fff8 0, #f6faf6 36%, #f2f7f3 100%);
+  color: @text;
+  min-height: 100vh;
+}
+
+h1, h2, h3, p { margin: 0; }
+
+.shell {
+  max-width: 980px;
+  margin: 0 auto;
+  padding: 24px 16px 56px;
+}
+
+.card {
+  background: @panel;
+  border: 1px solid @line;
+  border-radius: @radius;
+  box-shadow: @shadow;
+}
+
+// Buttons
+button {
+  border: 0;
+  cursor: pointer;
+  transition: transform .16s ease, box-shadow .16s ease, opacity .16s ease;
+  font: inherit;
+
+  &:hover { transform: translateY(-1px); }
+  &:disabled { cursor: not-allowed; opacity: 0.55; transform: none; }
+}
+
+.btn-primary {
+  background: @accent-strong;
+  color: #fff;
+  padding: 14px 20px;
+  border-radius: 14px;
+  box-shadow: 0 12px 30px rgba(77, 106, 83, 0.18);
+  font-weight: 700;
+}
+
+.btn-secondary {
+  background: #fff;
+  color: @accent-strong;
+  padding: 14px 20px;
+  border-radius: 14px;
+  border: 1px solid @line;
+  font-weight: 700;
+}
+
+// Screen toggle
+.screen { display: none; }
+.screen.active { display: block; }
